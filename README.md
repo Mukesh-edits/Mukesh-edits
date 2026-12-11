@@ -84,46 +84,11 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
 
-<a href="https://github.com/Mukesh-edits">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Mukesh-edits&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
-</a>
-<a href="https://github.com/Mukesh-edits">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mukesh-edits&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
-</a>
-
-</div>
-
----
-
-## 🔥 Streak Stats
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Mukesh-edits&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://github.com/Mukesh-edits)
-
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Mukesh-edits&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github.com/Mukesh-edits)
-
-</div>
-
----
-
-## 🏆 Trophy Wall
-
-<div align="center">
-
-[![Trophies](https://github-profile-trophy.vercel.app/?username=Mukesh-edits&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/Mukesh-edits)
+[View contributions and activity](https://github.com/Mukesh-edits#contribution-activity) · [Explore repositories](https://github.com/Mukesh-edits?tab=repositories)
 
 </div>
 
@@ -153,6 +118,7 @@
 | Project | Stack | Highlights |
 |:--------|:------|:-----------|
 | [**🔍 DevLens**](https://github.com/Mukesh-edits/devlens) — AI GitHub Repo Analyzer | React · Vite · Node.js · FastAPI · LangChain · Gemini · Pinecone · MongoDB | End-to-end RAG pipeline · scores repos across 5 quality dimensions · detects exposed `.env` files & missing CI/CD · deployed Vercel + Render |
+| [**⚙️ ChronosFlow**](https://github.com/Mukesh-edits/ChronosFlow) — Distributed Workflow Engine | Python · FastAPI · Redis · PostgreSQL · Docker | Durable workflow execution · Crash recovery · Automated task retries · Real-time monitoring |
 | [**🎤 PrepAI**](https://github.com/Mukesh-edits/prepai) — AI Mock Interview Platform | React · Vite · Tailwind · Node.js · MongoDB · JWT · OpenRouter API · Web Speech API | Parses PDF resumes · generates 10 role-specific questions · voice + text input · scores answers · persistent history |
 | [**👁️ Hand Gesture Recognition**](https://github.com/Mukesh-edits) | Python · OpenCV | Real-time finger tracking & number recognition using computer vision |
 
